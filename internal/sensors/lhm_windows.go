@@ -99,7 +99,7 @@ try {
   exit 5
 }
 $c.IsCpuEnabled = $true; $c.IsGpuEnabled = $true; $c.IsMemoryEnabled = $true
-$c.IsMotherboardEnabled = $true; $c.IsStorageEnabled = $true; $c.IsNetworkEnabled = $true
+$c.IsMotherboardEnabled = $true; $c.IsStorageEnabled = $false; $c.IsNetworkEnabled = $true
 # The "controllers" group talks to NZXT Kraken and Corsair devices over HID;
 # Phosphor turns it off when it drives one of those screens itself.
 $c.IsControllerEnabled = ($env:FP_LHM_CONTROLLERS -ne '0')
